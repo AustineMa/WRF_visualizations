@@ -1,0 +1,19 @@
+install anaconda
+
+Open anaconda prompt and type in these commands 
+1.conda create -n wrf_env python=3.10 // creates environment
+2.conda activate wrf_env
+3.conda install -c conda-forge wrf-python
+4.conda install -c conda-forge netcdf4 xarray matplotlib cartopy geopandas //install needed packages
+5.conda install notebook//installs jupyter notebook inside the virtual environment
+6.python -m ipykernel install --user --name=wrf --display-name "Python (WRF)"
+7.jupyter notebook//opens jupyter notebook
+
+ Select the WRF Environment in Jupyter
+When you create a new notebook:
+
+Click New (top-right)
+
+Choose "Python (WRF)" from the list
+
+You’ll now be running Jupyter with all the packages installed in your WRF environment.

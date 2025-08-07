@@ -1,0 +1,21 @@
+# 🌍 Weather Data Visualizations in Jupyter
+
+This repository contains a collection of visualizations and analysis notebooks for exploring weather and climate data, mainly from **WRF (Weather Research and Forecasting)** model outputs. These notebooks showcase interactive and static plots using Python scientific libraries.
+
+## 📌 Overview
+
+The main goal of this project is to:
+- Load and preprocess WRF or NetCDF datasets
+- Visualize variables like rainfall, temperature, wind, and humidity
+- Generate per-county statistics and anomaly detection (Kenya-specific)
+- Export maps and insights for reporting 
+
+## 🧰 Tools & Libraries Used
+
+- Python 3.10
+- Jupyter Notebook
+- `xarray`, `netCDF4` – for working with weather data
+- `matplotlib`, `cartopy`, `plotly` – for visualizations
+- `pandas`, `numpy` – for data wrangling
+- `geopandas`, `shapely` – for geographic overlays
+- `wrf-python` – for extracting WRF variables
